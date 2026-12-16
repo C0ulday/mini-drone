@@ -1,12 +1,6 @@
 # Micro Drone & Custom Remote
 
-A small quadcopter and its own remote, built from scratch: flight electronics,
-brushed-motor driving, a wireless link, and power. 
-
-## What it is
-
-A micro / tiny-whoop-class drone built end to end to learn the whole stack: motor
-driving, real-time control, a radio link, power, and hand assembly.
+A small quadcopter in the form of a PCB, allowing me to fully observe the life of an embedded product.
 
 ## Hardware
 
@@ -35,6 +29,11 @@ driving, real-time control, a radio link, power, and hand assembly.
 - (feature i want to add): an electromagnet, switched by a MOSFET, for a payload pick-and-release
   experiment (separate power domain).
 
+## Steps
+1. Wire by hand and test everything: motors, MPU
+2. PCB conception on KiCAD
+3. Final product and adjusments
+   
 ## Circuit
 
 ![Complete Circuit](Electronics/Images/KiCAD_sketch.png)
