@@ -6,14 +6,14 @@ A small quadcopter in the form of a PCB, allowing me to fully observe the life o
 
 | Category               | Details |
 |------------------------|---------|
-| **MCU (drone & remote)** | ESP32-C3 Super Mini – RISC-V 32‑bit @ 160 MHz, WiFi + BLE 5.0 |
+| **MCU (drone & remote)** | ESP32-C3 Super Mini |
 | **Motors**             | 4x coreless brushed DC motors (8 × 16 mm), ~5200 RPM, with propellers |
 | **Motor drivers**      | 4x AO3400 N‑channel MOSFETs (SOT‑23) – one per motor, low‑side PWM switching, mounted on SOT23‑to‑DIP breakout boards for prototyping |
-| **Flight battery**     | 1S LiPo 200 mAh – 3.7 V – 45C (PH2.0 connector) |
+| **Flight battery**     | 1S LiPo 200 mAh , 3.7 V |
 | **Charger**            | ISDT PD60 (1‑4S LiPo compatible) |
 | **Storage**            | 64 GB micro SD card (logging / config) |
 | **Mechanics**          | M2.5 brass standoffs; prototype frame from wooden sticks (3D‑printed frame designed, print pending) |
-| **Bench power supply** | 12 V – 3 A DC adapter (for bench testing) |
+| **Bench power supply** | 12 V - 3 A DC adapter (for bench testing) |
 
 
 ## How it works
