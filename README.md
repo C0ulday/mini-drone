@@ -34,7 +34,7 @@ A small quadcopter in the form of a PCB, allowing me to fully observe the life o
 2. If it's working then, PCB conception on KiCAD
 3. Final product and adjusments
    
-## Circuit
+## Circuit : First test
 
 ![Complete Circuit](Electronics/Images/KiCAD_sketch.png)
 
