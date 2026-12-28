@@ -41,4 +41,9 @@ A small quadcopter in the form of a PCB, allowing me to fully observe the life o
 ## Drone's frame
 ![Complete Circuit](Electronics/Images/frame.png)
 
-## Controlling one moter and his driver 
+## Controlling the moter and his driver 
+
+So the first step, is to control 1 motor, then 2, and then the 4 at the same time.
+If this step is working, adding the MPU and see if the circuit works fine.
+
+## PCB conception
