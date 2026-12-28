@@ -8,7 +8,7 @@ A small quadcopter in the form of a PCB, allowing me to fully observe the life o
 |------------------------|---------|
 | **MCU (drone & remote)** | ESP32-C3 Super Mini |
 | **Motors**             | 4x coreless brushed DC motors (8 × 16 mm), ~5200 RPM, with propellers |
-| **Motor drivers**      | 4x AO3400 N‑channel MOSFETs (SOT‑23) – one per motor, low‑side PWM switching, mounted on SOT23‑to‑DIP breakout boards for prototyping |
+| **Motor drivers**      | 4x AO3400 N‑channel MOSFETs (SOT‑23) : one per motor, low‑side PWM switching, mounted on SOT23‑to‑DIP breakout boards for prototyping |
 | **Flight battery**     | 1S LiPo 200 mAh , 3.7 V |
 | **Charger**            | ISDT PD60 (1‑4S LiPo compatible) |
 | **Storage**            | 64 GB micro SD card (logging / config) |
@@ -30,8 +30,8 @@ A small quadcopter in the form of a PCB, allowing me to fully observe the life o
   experiment (separate power domain).
 
 ## Steps
-1. Wire by hand and test everything: motors, MPU
-2. PCB conception on KiCAD
+1. Wire by hand and test everything: motors, MPU etc.
+2. If it's working then, PCB conception on KiCAD
 3. Final product and adjusments
    
 ## Circuit
