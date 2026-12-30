@@ -648,7 +648,7 @@
         "uuid": "45e62163-50c8-4098-9c8b-dfd76070434a"
       }
     ],
-    "used_designators": "R1-2,#PWR3-5,Q1,#FLG3,U1",
+    "used_designators": "Battery1,TP1-5,R3-10,C4-8,#PWR6-20,D1-4,Q1-4,#FLG1,J1-5",
     "variants": []
   },
   "sheets": [
