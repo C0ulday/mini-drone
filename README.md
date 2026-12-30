@@ -1,6 +1,7 @@
 # Micro Drone & Custom Remote
 
 A small quadcopter whose PCB is also its frame. I want to see the whole life of an embedded product. Basically, from the bench prototype to the  wireless link to the schematic , PCB and flight.
+
 ---
 
 ## ✦ Hardware
